@@ -1,6 +1,6 @@
 ---
 description: MultiArch Alpine Linux + S6 + Python3 + MkDocsMaterial
-alpine_branch: v3.23
+alpine_branch: v3.24
 arches: [aarch64, armv7l, x86_64]
 tags: [dev, usershell]
 ---
@@ -16,7 +16,7 @@ started.
 {{ m.srcimage('alpine-python3') }} with the {{
 m.pypipkg('mkdocs-material') }} package installed in it.
 
-???+ warning "EOL on November 5, 2026"
+???+ warning "EOL on May 5, 2027"
 
     [MkDocsMaterial][1] has entered final maintenance period after
     announcing its End-Of-Life ([relevant issue][5]), although
