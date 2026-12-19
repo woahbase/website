@@ -1,6 +1,6 @@
 ---
 description: MultiArch Alpine Linux + S6 + Lua + LuaRocks
-alpine_branch: v3.24
+alpine_branch: v3.25
 arches: [aarch64, armhf, armv7l, i386, ppc64le, riscv64, s390x, x86_64]
 tags: [dev, usershell]
 multi_versions: ['5.1', '5.2', '5.3', '5.4', '5.5']
