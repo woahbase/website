@@ -1,6 +1,6 @@
 ---
 description: MultiArch Alpine Linux + S6 + Python3 + Buildbot (Master)
-alpine_branch: v3.22
+alpine_branch: v3.25
 arches: [aarch64, armhf, armv7l, i386, ppc64le, riscv64, s390x, x86_64]
 ghrepo: alpine-buildbot
 has_services: [compose, nomad]
